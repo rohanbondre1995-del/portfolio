@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Selected Works</title>
+    <!-- Tailwind CSS Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide / FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Premium Swiss Sans-Serif Font Matrix -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        bgDark: '#1A1A1A',
+                        cardDark: '#222222',
+                        textOffWhite: '#F9F9F9',
+                        borderDark: '#2E2E2E'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#1A1A1A] text-[#F9F9F9] font-sans antialiased selection:bg-neutral-800 selection:text-white">
+
+    <!-- Global Minimal Navigation Header Bar -->
+    <header class="sticky top-0 z-50 bg-[#1A1A1A]/80 backdrop-blur-md border-b border-[#2E2E2E] px-6 md:px-12 lg:px-24 py-5 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <span class="w-2 h-2 bg-white rounded-full"></span>
+            <span class="font-bold tracking-tight text-lg uppercase">PORTFOLIO</span>
+        </div>
+        <nav class="flex items-center gap-6 text-xs uppercase tracking-widest font-semibold text-neutral-400">
+            <a href="#work" class="hover:text-[#F9F9F9] transition-colors">Work</a>
+            <a href="#design-system" class="hover:text-[#F9F9F9] transition-colors">Spec</a>
+            <a href="#contact" class="hover:text-[#F9F9F9] transition-colors">Contact</a>
+        </nav>
+    </header>
+
+    <main class="px-6 md:px-12 lg:px-24 py-16 space-y-32 max-w-7xl mx-auto">
+
+        <!-- Structural Hero Typographic Headline Section -->
+        <section class="max-w-4xl space-y-6 pt-8">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.1] text-[#F9F9F9]">
+                Crafting enduring brand identities through intentional design.
+            </h1>
+            <p class="text-lg md:text-xl text-neutral-400 font-light leading-relaxed max-w-2xl">
+                Specializing in premium brand systems, structural layout configurations, visual asset guidelines, and collaborative project management design frameworks.
+            </p>
+        </section>
+
+        <hr class="border-[#2E2E2E]">
+
+        <!-- ASYMMETRIC PORTFOLIO SHOWCASE GRID SECTION (10 GENERIC PROJECTS TOTAL) -->
+        <section id="work" class="space-y-12">
+            <div class="flex justify-between items-baseline">
+                <h2 class="text-xs font-bold tracking-widest text-neutral-500 uppercase">Selected Portfolio Work / 10 Frameworks</h2>
+                <span class="text-xs text-neutral-600 font-mono">INDEX_2026</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Large Asymmetric Span Layout -->
+                <div class="md:col-span-2 bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/9] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_01</span>
+                    </div>
+                    <div class="flex justify-between items-start pt-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_01 // BRAND SYSTEM</h3>
+                            <p class="text-xs text-neutral-500 mt-1">Premium structural architectural identity system development patterns.</p>
+                        </div>
+                        <span class="text-xs font-mono text-neutral-500 uppercase tracking-wider">[ Identity ]</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_02</span>
+                    </div>
+                    <div class="pt-4">
+                        <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_02 // PACKAGING CONFIGURATION</h3>
+                        <p class="text-xs text-neutral-500 mt-1">Organic geometric packaging print guidelines layouts matrix.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3: External Live Site Project Target Anchor -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_03</span>
+                    </div>
+                    <div class="flex justify-between items-start pt-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_03 // DIGITAL ECOSYSTEM</h3>
+                            <p class="text-xs text-neutral-500 mt-1">Sustainable hospitality footprint asset framework system maps.</p>
+                        </div>
+                        <a href="#" class="inline-flex items-center gap-1 text-[10px] font-bold tracking-wider uppercase bg-[#F9F9F9] text-black px-2 py-1 hover:bg-neutral-200">
+                            <span>Live Site</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Second External Live Site Anchor Component -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_04</span>
+                    </div>
+                    <div class="flex justify-between items-start pt-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_04 // INTERFACE SYSTEM</h3>
+                            <p class="text-xs text-neutral-500 mt-1">E-commerce social strategy system configuration nodes.</p>
+                        </div>
+                        <a href="#" class="inline-flex items-center gap-1 text-[10px] font-bold tracking-wider uppercase bg-[#F9F9F9] text-black px-2 py-1 hover:bg-neutral-200">
+                            <span>Live Site</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5: Freelance Independent System Tag Badge -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500 relative">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="absolute top-3 left-3 bg-[#F9F9F9] text-black text-[9px] font-bold uppercase tracking-widest px-2 py-0.5">Independent / Freelance</span>
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_05</span>
+                    </div>
+                    <div class="pt-4">
+                        <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_05 // VISUAL STRATEGY</h3>
+                        <p class="text-xs text-neutral-500 mt-1">Multi-platform asset scaling framework generation layouts.</p>
+                    </div>
+                </div>
+
+                <!-- Project 6: Second Freelance Independent Tag Badge Component -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500 relative">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="absolute top-3 left-3 bg-[#F9F9F9] text-black text-[9px] font-bold uppercase tracking-widest px-2 py-0.5">Independent / Freelance</span>
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_06</span>
+                    </div>
+                    <div class="pt-4">
+                        <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_06 // GRAPHIC ARCHITECTURE</h3>
+                        <p class="text-xs text-neutral-500 mt-1">Culinary identity frameworks and vector composition sets.</p>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_07</span>
+                    </div>
+                    <div class="pt-4">
+                        <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_07 // INDUSTRIAL LOGOMARK</h3>
+                        <p class="text-xs text-neutral-500 mt-1">Industrial geometric corporate identity marking guidelines.</p>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_08</span>
+                    </div>
+                    <div class="pt-4">
+                        <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_08 // EDITORIAL PRINT GRID</h3>
+                        <p class="text-xs text-neutral-500 mt-1">A strict 12-column dynamic Swiss layout grid typography book.</p>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_09</span>
+                    </div>
+                    <div class="pt-4">
+                        <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_09 // VARIABLE UI SYSTEM</h3>
+                        <p class="text-xs text-neutral-500 mt-1">Centralized unified variable token libraries construction system.</p>
+                    </div>
+                </div>
+
+                <!-- Project 10 -->
+                <div class="bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+                    <div class="aspect-[16/10] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+                        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_10</span>
+                    </div>
+                    <div class="pt-4">
+                        <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_10 // STRUCTURAL PACKAGING</h3>
+                        <p class="text-xs text-neutral-500 mt-1">Chemical-free inkless direct raw unbleached fiber prototypes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-[#2E2E2E]">
+
+        <!-- TYPOGRAPHY SYSTEM SPEC & COLOR SYSTEM SPEC SECTION -->
+        <section id="design-system" class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Typography Hierarchy Block Spec -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="space-y-1">
+                    <span class="text-xs font-bold tracking-widest text-neutral-500 uppercase">02 / Typography Ecosystem</span>
+                    <h2 class="text-2xl font-bold tracking-tight text-[#F9F9F9]">Type System & Scale Hierarchy</h2>
+                </div>
+                <div class="border border-[#2E2E2E] bg-[#222222]/20 p-6 md:p-8 space-y-6">
+                    <div class="border-b border-[#2E2E2E] pb-4">
+                        <span class="block text-[10px] font-mono text-neutral-500 mb-1">Display Bold Header / H1 Scale Layout</span>
+                        <p class="text-4xl font-bold text-white tracking-tight">AaBbCcDd 0123</p>
+                    </div>
+                    <div class="border-b border-[#2E2E2E] pb-4">
+                        <span class="block text-[10px] font-mono text-neutral-500 mb-1">Functional Body Copy Scale Layout</span>
+                        <p class="text-sm text-neutral-400 font-light leading-relaxed">
+                            Clean typographical architectures built around the principles of intentional whitespace allocation and absolute, scannable pixel precision.
+                        </p>
+                    </div>
+                    <div>
+                        <span class="block text-[10px] font-mono text-neutral-500 mb-1">Mono Tag Parameter Token Scale Layout</span>
+                        <p class="text-xs font-mono uppercase font-semibold text-white tracking-widest">#SYSTEM_SPEC_INDEX_MATRIX</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Color Palette System Swatches Spec -->
+            <div class="lg:col-span-5 space-y-6">
+                <div class="space-y-1">
+                    <span class="text-xs font-bold tracking-widest text-neutral-500 uppercase">03 / Palette Guidelines</span>
+                    <h2 class="text-2xl font-bold tracking-tight text-[#F9F9F9]">Color Swatches Definition</h2>
+                </div>
+                <div class="grid grid-cols-1 gap-3">
+                    <div class="border border-[#2E2E2E] bg-[#222222]/40 p-3 flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-[#1A1A1A] border border-neutral-700"></div>
+                            <div>
+                                <h4 class="text-xs font-bold text-white">Charcoal Canvas</h4>
+                                <p class="text-[11px] text-neutral-400 font-light">Primary Grid Base Background</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-mono text-neutral-500">#1A1A1A</span>
+                    </div>
+                    <div class="border border-[#2E2E2E] bg-[#222222]/40 p-3 flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-[#222222] border border-neutral-700"></div>
+                            <div>
+                                <h4 class="text-xs font-bold text-white">Elevated Slate</h4>
+                                <p class="text-[11px] text-neutral-400 font-light">Secondary Card Container</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-mono text-neutral-500">#222222</span>
+                    </div>
+                    <div class="border border-[#2E2E2E] bg-[#222222]/40 p-3 flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-[#F9F9F9] border border-neutral-700"></div>
+                            <div>
+                                <h4 class="text-xs font-bold text-black">Crisp Off-White</h4>
+                                <p class="text-[11px] text-neutral-400 font-light">Primary Typography Accent</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-mono text-neutral-500">#F9F9F9</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Minimal High-Impact Footer Component Section -->
+    <footer id="contact" class="border-t border-[#2E2E2E] bg-[#151515] mt-32 px-6 md:px-12 lg:px-24 py-16">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-12">
+            <div class="space-y-4 max-w-xl">
+                <span class="text-xs font-bold tracking-widest text-neutral-500 uppercase">Project Collaborations</span>
+                <h3 class="text-3xl md:text-4xl font-bold tracking-tight text-[#F9F9F9]">Let's build something together.</h3>
+                <p class="text-sm text-neutral-400 font-light">Available for select freelance contracts, identity restructuring configurations, and design ecosystem execution strategy charts.</p>
+            </div>
+            
+            <div class="flex flex-col gap-3 text-sm font-semibold tracking-wider text-neutral-400">
+                <a href="mailto:rohanbondre1995@gmail.com" class="hover:text-white transition-colors">rohanbondre1995@gmail.com</a>
+                <a href="https://linkedin.com/in/rohanbondre" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">LinkedIn</a>
+                <a href="https://behance.net/rohanbondre" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Behance</a>
+                <span class="text-xs text-neutral-600 font-normal pt-4">© 2026 REPOSITORY INDEX. ALL RIGHTS RESERVED.</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
