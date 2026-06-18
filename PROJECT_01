@@ -1,0 +1,13 @@
+<!-- Project 1: Large Asymmetric Span Layout -->
+<a href="project-01.html" class="block md:col-span-2 bg-[#222222]/40 border border-[#2E2E2E] p-4 group transition-all duration-300 hover:border-neutral-500">
+    <div class="aspect-[16/9] bg-neutral-900 border border-[#2E2E2E] flex items-center justify-center relative overflow-hidden">
+        <span class="text-xs font-mono tracking-widest text-neutral-600">ASSET_FRAME_01</span>
+    </div>
+    <div class="flex justify-between items-start pt-4">
+        <div>
+            <h3 class="text-lg font-bold text-[#F9F9F9]">PROJECT_01 // BRAND SYSTEM</h3>
+            <p class="text-xs text-neutral-500 mt-1">Premium structural architectural identity system development patterns.</p>
+        </div>
+        <span class="text-xs font-mono text-neutral-500 uppercase tracking-wider">[ Identity ]</span>
+    </div>
+</a>
